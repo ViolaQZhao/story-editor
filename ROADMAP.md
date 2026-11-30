@@ -1,6 +1,6 @@
 # Roadmap
 
-The Story Editor is an ongoing project. This page records how it got here, where the Nootka Street prototype stands and what comes next.
+The Story Editor is an ongoing project: a tool for exploring environmental and sustainability decisions under uncertainty. Testing starts from landscape and planting design, the field I know best. This page records how the project got here, where the Nootka Street prototype stands and what comes next.
 
 ![Roadmap of The Story Editor, December 2025 to 2027](images/roadmap.png)
 

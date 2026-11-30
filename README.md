@@ -1,13 +1,15 @@
 # The Story Editor
 
-**A tool for exploring how a landscape design performs across many possible futures.**
+**A tool for exploring how environmental and sustainability decisions perform across many possible futures.**
 
 *Viola (Qianqian) Zhao · Master of Landscape Architecture, University of British Columbia*
 *Graduate project report: [doi.org/10.14288/1.0452435](https://doi.org/10.14288/1.0452435)*
 
-A landscape design takes effect over decades, under climate, maintenance and ecological conditions that cannot be known in advance. In the Story Editor, the user assembles a model of a place from events, decisions and site elements, runs it many times, and reads the results as a distribution of outcomes and as storylines that can be traced back to the choices that shaped them.
+Decisions about the environment take effect over decades, under climate, social and ecological conditions that cannot be known in advance. In the Story Editor, the user assembles a model of a place or system from events, decisions and the elements that matter to their project, runs it many times, and reads the results as a distribution of outcomes and as storylines that can be traced back to the choices that shaped them.
 
-This is an ongoing project. The current prototype tests a real planting design on Nootka Street, Vancouver ([jump to the prototype](#current-prototype-nootka-street-november-2026)).
+The method is meant for any spatial and temporal project shaped by many interacting factors, across environmental planning and sustainability. Because the tool is assemblable, people in different fields can bring the factors and questions of their own projects.
+
+This is an ongoing project. Testing starts from the field I know best, landscape and planting design: the current prototype tests a real planting design on Nootka Street, Vancouver ([jump to the prototype](#current-prototype-nootka-street-november-2026)).
 
 ## Roadmap
 

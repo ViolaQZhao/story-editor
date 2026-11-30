@@ -1,57 +1,87 @@
 # The Story Editor
 
-### A Representational Method for Landscape Indeterminacy
+**A tool for exploring how a landscape design performs across many possible futures.**
 
-*Master of Landscape Architecture Thesis · University of British Columbia*
+*Viola (Qianqian) Zhao · Master of Landscape Architecture, University of British Columbia*
+*Graduate project report: [doi.org/10.14288/1.0452435](https://doi.org/10.14288/1.0452435)*
+
+![Nootka Street prototype: the report of one storyline at year 50, with plan, section, block model and habitat tests](images/nootka_report.png)
+
+A landscape design takes effect over decades, under climate, maintenance and ecological conditions that cannot be known in advance. In the Story Editor, the user assembles a model of a place from events, decisions and site elements, runs it many times, and reads the results as a distribution of outcomes and as storylines that can be traced back to the choices that shaped them.
+
+This is an ongoing project. The current prototype tests a real planting design on Nootka Street, Vancouver.
+
+## Current prototype: Nootka Street (November 2026)
+
+The prototype simulates 50 years of the forest section of the Nootka Street ecological corridor, between East 14th and East 16th Avenue (the site of my 2025 Sustainability Scholars project with the City of Vancouver). It asks one question: fifty years after planting, can the plant community support habitat for Steller's jay and Anna's hummingbird?
+
+![The same storyline at years 1, 10, 30 and 50](images/nootka_growth.png)
+
+- **Simulate**: one run is one possible future of one design. Each year trees grow, and each tree can be lost to modelled causes such as drought, heat, wind, shade or age. Seven external events can be switched on or off.
+- **Explore**: a run of the browser app meets 60 designs with the same 20 sampled futures, 1,200 timelines in total, and groups them by which birds have their habitat conditions met.
+- **Assemble**: after a first run, the user switches event modules on or off, sets management (watering, replanting, invasive plant control, glade management, red alder removal) and anchors the plants they have settled on before the next run.
+- **Read**: any timeline opens as a report with a plan, a section and a block model for each decade, the fate of every tree, and the most critical issues to address in the next design change.
+- **Evidence**: parameters come from a [literature table](nootka/literature/) in which each value is marked verified, unverified or a gap.
+
+Code, how to run it and known limits: [nootka/](nootka/).
+
+## Roadmap
+
+![Roadmap of The Story Editor, December 2025 to 2027](images/roadmap.png)
+
+The engine is currently a rule-based simulation. The next steps bring in data and machine learning:
+
+1. **Learn parameters from data**: replace judgement-based ranges with estimates fitted to tree inventory, growth and climate data.
+2. **Extract source-linked knowledge**: use language models to draw events and causal relationships from research and policy documents, each linked to its source.
+3. **Explore faster**: train surrogate models on simulated runs so outcomes update as soon as a user changes a choice.
+
+The full history and plan are in [ROADMAP.md](ROADMAP.md).
+
+## Origin: the graduate project
+
+*The Story Editor: A Representational Method for Landscape Indeterminacy* began as my Master of Landscape Architecture graduate project.
 
 > Representation not as a finished output that fixes a single reading,
-> but as a **substrate** — assemblable, transmissible, and open to continuation.
+> but as a **substrate**: assemblable, transmissible, and open to continuation.
 
-<!-- 主视觉图：上传到 images/ 后，把下面这行的路径改成你的图 -->
+Conventional landscape representation works as output: a plan, a render or a section fixes one interpretation. The graduate project reframes representation as substrate. Landscape is modelled as an event network in which **nodes** are events, **edges** are causal relations, and **parameters** carry observable data.
+
 ![The Story Editor](images/SE_General.jpg)
 
----
+![The Story Editor interface](images/SE_Screenshot.png)
 
-## Overview
+Four structural features:
 
-Conventional landscape representation works as **output**: a finished artifact — a plan, a render, a section — that fixes one interpretation and closes the reading. *The Story Editor* reframes representation as **substrate**. Landscape is modeled as an event-network topology: **nodes** are events, **edges** are causal relations, and **parameters** carry observable data. The result is assemblable, transmissible, and open to continuation by others.
+- **Deep time**: a 2.5-million-year baseline weights events across every scale, so a single afternoon and an ice age can be read on the same ground.
+- **Multi-scale interaction**: micro, global and continental events share one timeline, reconciled through parameter weights.
+- **Irreversibility**: entropy accumulates as the network grows; choices cannot be undone.
+- **Parallel possibilities**: branching subgraphs and a reboot mechanic make the plurality of futures something you can enter and compare.
 
-## The Problem
+![Structural features](images/Cosmic_Features.jpg)
 
-To represent uncertainty is, paradoxically, to make it certain — the moment an open future is drawn, it settles into a single fixed image. Traditional landscape media inherit this: they resolve indeterminacy into one authored result. This thesis asks whether representation can instead **hold indeterminacy open** — carrying plurality rather than collapsing it.
+The method was demonstrated on the Rhône Glacier, chosen as a vehicle rather than a subject.
 
-## The Instrument
+![Rhône Glacier demonstration](images/Rhone_Demonstration.jpg)
 
-*The Story Editor* is a visual editor for **event-network topologies**:
+## Repository layout
 
-- **Nodes** — events
-- **Edges** — causal relations between events
-- **Parameters** — observable data carried by the network
+```
+README.md            this page
+ROADMAP.md           how the project got here, current state, known limits and next steps
+images/              figures
+nootka/              Nootka Street prototype
+  engine/            simulation engine (Python), self-checks, report and drawing scripts
+  engine/app/        browser app (runs the same engine in the browser via Pyodide)
+  literature/        parameter table with sources
+  data_scripts/      script and notes for downloading the City of Vancouver open data
+```
 
-<!-- 工具界面 / 图解：替换成你的图 -->
-![The instrument](images/SE_Screenshot.png)
+## How this is built
 
-## Four Structural Features
-
-- **Deep time** — A 2.5-million-year baseline weights events across every scale, so a single afternoon and an ice age can be read on the same ground.
-- **Multi-scale interaction** — Micro, global, and continental events share one timeline, reconciled through parameter weights rather than separated into registers.
-- **Irreversibility** — Entropy accumulates as the network grows; choices cannot be undone, which is what makes them mean something.
-- **Parallel possibilities** — Branching subgraphs and a reboot mechanic make the plurality of futures something you can enter and compare, not just assert.
-
-<!-- 工具界面 / 图解：替换成你的图 -->
-![The instrument](images/Cosmic_Features.jpg)
-
-## Demonstration — Rhône Glacier
-
-The method is demonstrated on the **Rhône Glacier**, chosen as a vehicle rather than a subject.
-
-<!-- 工具界面 / 图解：替换成你的图 -->
-![The instrument](images/Rhone_Demonstration.jpg)
-
-<!-- demo 视频封面：上传封面图到 images/，把链接换成你的 Vimeo/YouTube 地址 -->
-[![Watch the demo](images/demo-cover.png)](https://vimeo.com/你的视频链接)
+I design the model, choose the site, events, decisions and outcome tests, and review the parameters and results. Much of the code is written with AI coding tools (Claude Code, Codex), under my direction.
 
 ---
 
-**Qianqian Viola Zhao**
-*Master of Landscape Architecture · University of British Columbia*
+**Viola (Qianqian) Zhao** · Master of Landscape Architecture, University of British Columbia
+
+All rights reserved. If you would like to use or build on this work, please contact me.

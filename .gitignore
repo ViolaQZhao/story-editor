@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Generated output
+nootka/engine/report/
+nootka/engine/out/*.png
+
+# Rhino and CAD working files (not published)
+*.3dm
+*.3dmbak
+*.dwg
+*.dxf
+
+# Raw downloads (re-create with nootka/data_scripts/download_nootka_data.py)
+*.zip
+data_raw/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

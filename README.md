@@ -5,25 +5,9 @@
 *Viola (Qianqian) Zhao · Master of Landscape Architecture, University of British Columbia*
 *Graduate project report: [doi.org/10.14288/1.0452435](https://doi.org/10.14288/1.0452435)*
 
-![Nootka Street prototype: the report of one storyline at year 50, with plan, section, block model and habitat tests](images/nootka_report.png)
-
 A landscape design takes effect over decades, under climate, maintenance and ecological conditions that cannot be known in advance. In the Story Editor, the user assembles a model of a place from events, decisions and site elements, runs it many times, and reads the results as a distribution of outcomes and as storylines that can be traced back to the choices that shaped them.
 
-This is an ongoing project. The current prototype tests a real planting design on Nootka Street, Vancouver.
-
-## Current prototype: Nootka Street (November 2026)
-
-The prototype simulates 50 years of the forest section of the Nootka Street ecological corridor, between East 14th and East 16th Avenue (the site of my 2025 Sustainability Scholars project with the City of Vancouver). It asks one question: fifty years after planting, can the plant community support habitat for Steller's jay and Anna's hummingbird?
-
-![The same storyline at years 1, 10, 30 and 50](images/nootka_growth.png)
-
-- **Simulate**: one run is one possible future of one design. Each year trees grow, and each tree can be lost to modelled causes such as drought, heat, wind, shade or age. Seven external events can be switched on or off.
-- **Explore**: a run of the browser app meets 60 designs with the same 20 sampled futures, 1,200 timelines in total, and groups them by which birds have their habitat conditions met.
-- **Assemble**: after a first run, the user switches event modules on or off, sets management (watering, replanting, invasive plant control, glade management, red alder removal) and anchors the plants they have settled on before the next run.
-- **Read**: any timeline opens as a report with a plan, a section and a block model for each decade, the fate of every tree, and the most critical issues to address in the next design change.
-- **Evidence**: parameters come from a [literature table](nootka/literature/) in which each value is marked verified, unverified or a gap.
-
-Code, how to run it and known limits: [nootka/](nootka/).
+This is an ongoing project. The current prototype tests a real planting design on Nootka Street, Vancouver ([jump to the prototype](#current-prototype-nootka-street-november-2026)).
 
 ## Roadmap
 
@@ -61,7 +45,25 @@ Four structural features:
 
 The method was demonstrated on the Rhône Glacier, chosen as a vehicle rather than a subject.
 
-![Rhône Glacier demonstration](images/Rhone_Demonstration.jpg)
+[![Rhône Glacier demonstration: click to watch the demo video](images/Rhone_Demonstration.jpg)](https://youtu.be/N-haaHhczXE)
+
+**▶ [Watch the Rhône Glacier demo video on YouTube](https://youtu.be/N-haaHhczXE)**
+
+## Current prototype: Nootka Street (November 2026)
+
+The prototype simulates 50 years of the forest section of the Nootka Street ecological corridor, between East 14th and East 16th Avenue (the site of my 2025 Sustainability Scholars project with the City of Vancouver). It asks one question: fifty years after planting, can the plant community support habitat for Steller's jay and Anna's hummingbird?
+
+![Nootka Street prototype: the report of one storyline at year 50, with plan, section, block model and habitat tests](images/nootka_report.png)
+
+![The same storyline at years 1, 10, 30 and 50](images/nootka_growth.png)
+
+- **Simulate**: one run is one possible future of one design. Each year trees grow, and each tree can be lost to modelled causes such as drought, heat, wind, shade or age. Seven external events can be switched on or off.
+- **Explore**: a run of the browser app meets 60 designs with the same 20 sampled futures, 1,200 timelines in total, and groups them by which birds have their habitat conditions met.
+- **Assemble**: after a first run, the user switches event modules on or off, sets management (watering, replanting, invasive plant control, glade management, red alder removal) and anchors the plants they have settled on before the next run.
+- **Read**: any timeline opens as a report with a plan, a section and a block model for each decade, the fate of every tree, and the most critical issues to address in the next design change.
+- **Evidence**: parameters come from a [literature table](nootka/literature/) in which each value is marked verified, unverified or a gap.
+
+Code, how to run it and known limits: [nootka/](nootka/).
 
 ## Repository layout
 
